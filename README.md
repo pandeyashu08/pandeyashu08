@@ -22,7 +22,7 @@ I learn by building hands-on labs, troubleshooting them, and documenting the set
 ## 🧩 Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,linux,bash,powershell,kubernetes,docker,git,github&perline=8" alt="Azure, Linux, Bash, PowerShell, Kubernetes, Docker, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=azure,windows,linux,bash,powershell,kubernetes,docker,git&perline=8" alt="Azure, Windows, Linux, Bash, PowerShell, Kubernetes, Docker and Git" />
 </p>
 
 <p align="center">
@@ -52,10 +52,7 @@ A self-hosted Kubernetes learning environment running on Linux virtual machines.
 [![Elastic](https://img.shields.io/badge/Elastic_Stack-005571?style=flat-square&logo=elastic&logoColor=white)](https://www.elastic.co/)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
 
-### 🔐 [ITISS Resources](https://github.com/pandeyashu08/ITISS-Resources)
-A repository for IT infrastructure and security learning resources, including a **PKI Labs** section.
 
-[![PKI](https://img.shields.io/badge/PKI-X.509-6C5CE7?style=flat-square)](https://github.com/pandeyashu08/ITISS-Resources/tree/main/PKI-Labs)
 
 ### 💻 [PowerShell](https://github.com/pandeyashu08/Powershell)
 A collection of basic PowerShell commands and scripts.
@@ -68,7 +65,7 @@ A collection of basic PowerShell commands and scripts.
 - Linux system administration and networking
 - Kubernetes, containers and observability
 - Network defence, PKI and infrastructure security
-- PowerShell and shell-based automation
+- Bash ,PowerShell and shell-based automation
 
 ---
 
@@ -77,5 +74,6 @@ A collection of basic PowerShell commands and scripts.
 **Learning through labs. Improving through documentation.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-pandeyashu08-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pandeyashu08)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashutosh-pandey-ba9216291/)
 
 </div>
